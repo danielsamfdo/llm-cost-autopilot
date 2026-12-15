@@ -1,0 +1,1 @@
+[{"context_window":8192,"id":"my-small-model","input_per_1m":0.0,"output_per_1m":0.0,"provider":"Local","quality":0.6,"strengths":["chat"],"tier":1},{"context_window":200000,"id":"my-flagship","input_per_1m":2.0,"output_per_1m":8.0,"provider":"Example","quality":0.95,"strengths":["code","reasoning"],"tier":3}]
